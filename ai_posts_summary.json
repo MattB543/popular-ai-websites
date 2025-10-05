@@ -1,0 +1,17 @@
+{
+  "posts_processed": 3892,
+  "ea_posts": 987,
+  "lw_posts": 2378,
+  "comments_processed": 21497,
+  "ea_comments": 1331,
+  "lw_comments": 4320,
+  "post_url_mentions": 59237,
+  "comment_url_mentions": 10907,
+  "twitter_urls_loaded": 59843,
+  "twitter_domains_loaded": 4282,
+  "twitter_total_mentions": 90510,
+  "unique_urls": 113038,
+  "unique_domains": 9298,
+  "total_url_mentions": 70144,
+  "generated_at": "2025-10-05T14:12:37.410996"
+}
